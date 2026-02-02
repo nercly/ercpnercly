@@ -89,6 +89,9 @@ class Crm extends Controller {
 
     public function delete($id) {
         if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+            if (!isset($_POST['csrf_token']) || !checkCsrfToken($_POST['csrf_token'])) {
+                die('CSRF Token Hatası');
+            }
             $customer = $this->customerModel->getCustomerById($id);
             if ($customer->tenant_id != $_SESSION['tenant_id']) {
                 header('location: ' . URLROOT . '/crm');

@@ -10,42 +10,109 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --bg-dark: #121212;
-            --bg-card: #1e1e1e;
-            --text-main: #e0e0e0;
-            --accent-color: #3f51b5; /* Indigo */
+            --bg-body: #0a0b0d;
+            --bg-sidebar: #111418;
+            --bg-card: #161b22;
+            --bg-input: #0d1117;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+            --accent: #58a6ff; /* GitHub-like Blue */
+            --accent-glow: rgba(88, 166, 255, 0.15);
+            --border-color: #30363d;
+            --glass-bg: rgba(22, 27, 34, 0.8);
         }
         body {
-            background-color: var(--bg-dark);
+            background-color: var(--bg-body);
             color: var(--text-main);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            letter-spacing: -0.01em;
         }
         .sidebar {
             height: 100vh;
-            background-color: var(--bg-card);
-            border-right: 1px solid #333;
+            background-color: var(--bg-sidebar);
+            border-right: 1px solid var(--border-color);
             position: fixed;
-            width: 250px;
+            width: 260px;
+            z-index: 1000;
+            box-shadow: 10px 0 30px rgba(0,0,0,0.2);
         }
         .main-content {
-            margin-left: 250px;
-            padding: 20px;
+            margin-left: 260px;
+            padding: 30px;
+            min-height: 100vh;
         }
         .card {
             background-color: var(--bg-card);
-            border: 1px solid #333;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
             color: var(--text-main);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
         }
         .nav-link {
-            color: #b0b0b0;
+            color: var(--text-muted);
+            border-radius: 8px;
+            padding: 10px 15px;
+            margin-bottom: 4px;
+            font-weight: 500;
+            transition: all 0.2s;
         }
-        .nav-link:hover, .nav-link.active {
+        .nav-link:hover {
             color: #fff;
-            background-color: var(--accent-color);
+            background-color: rgba(255,255,255,0.05);
+        }
+        .nav-link.active {
+            color: #fff;
+            background-color: var(--accent);
+            box-shadow: 0 0 15px var(--accent-glow);
         }
         .navbar {
-            background-color: var(--bg-card);
-            border-bottom: 1px solid #333;
+            background-color: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            border-radius: 12px;
+            margin-bottom: 25px;
+            padding: 12px 20px;
+        }
+        .form-control, .form-select {
+            background-color: var(--bg-input);
+            border: 1px solid var(--border-color);
+            color: #fff;
+            border-radius: 8px;
+        }
+        .form-control:focus, .form-select:focus {
+            background-color: var(--bg-input);
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-glow);
+            color: #fff;
+        }
+        .badge {
+            font-weight: 600;
+            padding: 0.5em 0.8em;
+            border-radius: 6px;
+        }
+        .table {
+            color: var(--text-main);
+            border-color: var(--border-color);
+        }
+        .btn-primary {
+            background-color: var(--accent);
+            border: none;
+            box-shadow: 0 4px 12px var(--accent-glow);
+        }
+        .btn-primary:hover {
+            background-color: #4493f8;
+            transform: translateY(-1px);
+        }
+        h2, h3, h4, h5 {
+            font-weight: 700;
+            color: #fff;
+        }
+        .text-muted {
+            color: var(--text-muted) !important;
         }
     </style>
 </head>

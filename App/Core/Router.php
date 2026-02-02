@@ -20,6 +20,13 @@ class Router {
         // Authentication Check
         if ($this->currentController !== 'Auth') {
             if (!isLoggedIn()) {
+                // If it's an API request, return JSON
+                if ($this->currentController === 'Api') {
+                    header('Content-Type: application/json');
+                    http_response_code(401);
+                    echo json_encode(['error' => 'Unauthorized']);
+                    exit;
+                }
                 header('location: ' . URLROOT . '/auth/login');
                 exit;
             }

@@ -36,6 +36,24 @@ class Product extends Model {
         return $this->db->single();
     }
 
+    public function getVariants($product_id) {
+        $this->db->query('SELECT * FROM product_variants WHERE product_id = :product_id');
+        $this->db->bind(':product_id', $product_id);
+        return $this->db->resultSet();
+    }
+
+    public function addVariant($data) {
+        $this->db->query('INSERT INTO product_variants (product_id, name, value, sku, price_extra, stock_quantity)
+                          VALUES (:product_id, :name, :value, :sku, :price_extra, :stock_quantity)');
+        $this->db->bind(':product_id', $data['product_id']);
+        $this->db->bind(':name', $data['name']);
+        $this->db->bind(':value', $data['value']);
+        $this->db->bind(':sku', $data['sku']);
+        $this->db->bind(':price_extra', $data['price_extra']);
+        $this->db->bind(':stock_quantity', $data['stock_quantity']);
+        return $this->db->execute();
+    }
+
     public function updateProduct($data) {
         $this->db->query('UPDATE products SET category_id = :category_id, sku = :sku, name = :name, description = :description, price = :price, stock_quantity = :stock_quantity, min_stock_level = :min_stock_level, unit = :unit WHERE id = :id');
         $this->db->bind(':id', $data['id']);

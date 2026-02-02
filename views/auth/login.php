@@ -7,44 +7,51 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
-            background-color: #121212;
-            color: #e0e0e0;
+            background-color: #0a0b0d;
+            color: #c9d1d9;
             display: flex;
             align-items: center;
             justify-content: center;
             height: 100vh;
             margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
         }
         .login-card {
-            background-color: #1e1e1e;
-            border: 1px solid #333;
-            border-radius: 10px;
-            padding: 30px;
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 40px;
             width: 100%;
-            max-width: 400px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            max-width: 420px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
         }
         .form-control {
-            background-color: #2c2c2c;
-            border: 1px solid #444;
+            background-color: #0d1117;
+            border: 1px solid #30363d;
             color: #fff;
+            border-radius: 8px;
+            padding: 12px;
         }
         .form-control:focus {
-            background-color: #2c2c2c;
+            background-color: #0d1117;
             color: #fff;
-            border-color: #3f51b5;
-            box-shadow: none;
+            border-color: #58a6ff;
+            box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.15);
         }
         .btn-primary {
-            background-color: #3f51b5;
+            background-color: #238636;
             border: none;
+            padding: 12px;
+            font-weight: 600;
+            border-radius: 8px;
         }
         .btn-primary:hover {
-            background-color: #303f9f;
+            background-color: #2ea043;
         }
         .invalid-feedback {
-            color: #ff5252;
+            color: #f85149;
         }
+        h2 { font-weight: 700; color: #fff; }
     </style>
 </head>
 <body>
