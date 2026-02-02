@@ -1,0 +1,25 @@
+[Mon Feb  2 22:51:29 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Mon Feb  2 22:51:32 2026] [::1]:60284 Accepted
+[Mon Feb  2 22:51:32 2026] [::1]:60284 Closing
+[Mon Feb  2 22:51:32 2026] [::1]:60298 Accepted
+[Mon Feb  2 22:51:32 2026] [::1]:60298 Closing
+[Mon Feb  2 22:51:32 2026] [::1]:60306 Accepted
+[Mon Feb  2 22:51:32 2026] [::1]:60306 Closing
+[Mon Feb  2 22:51:33 2026] [::1]:60308 Accepted
+[Mon Feb  2 22:51:33 2026] [::1]:60308 [404]: GET /assets/js/main.js - No such file or directory
+[Mon Feb  2 22:51:33 2026] [::1]:60308 Closing
+[Mon Feb  2 22:51:35 2026] [::1]:60316 Accepted
+[Mon Feb  2 22:51:35 2026] [::1]:60316 Closing
+[Mon Feb  2 22:51:35 2026] [::1]:60328 Accepted
+[Mon Feb  2 22:51:35 2026] [::1]:60328 [404]: GET /assets/js/main.js - No such file or directory
+[Mon Feb  2 22:51:35 2026] [::1]:60328 Closing
+[Mon Feb  2 22:51:36 2026] [::1]:60340 Accepted
+[Mon Feb  2 22:51:36 2026] [::1]:60340 Closing
+[Mon Feb  2 22:51:36 2026] [::1]:60350 Accepted
+[Mon Feb  2 22:51:36 2026] [::1]:60350 [404]: GET /assets/js/main.js - No such file or directory
+[Mon Feb  2 22:51:36 2026] [::1]:60350 Closing
+[Mon Feb  2 22:51:36 2026] [::1]:35534 Accepted
+[Mon Feb  2 22:51:36 2026] [::1]:35534 Closing
+[Mon Feb  2 22:51:36 2026] [::1]:35540 Accepted
+[Mon Feb  2 22:51:36 2026] [::1]:35540 [404]: GET /assets/js/main.js - No such file or directory
+[Mon Feb  2 22:51:36 2026] [::1]:35540 Closing
