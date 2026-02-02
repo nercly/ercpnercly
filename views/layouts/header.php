@@ -47,10 +47,12 @@
             border-radius: 12px;
             color: var(--text-main);
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            transition: transform 0.2s, box-shadow 0.2s;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
         .card:hover {
-            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+            transform: translateY(-2px);
+            border-color: var(--accent);
         }
         .nav-link {
             color: var(--text-muted);
